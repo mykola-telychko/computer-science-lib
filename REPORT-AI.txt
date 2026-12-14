@@ -1,0 +1,480 @@
+COMPUTER-SCIENCE-LIB - AUDIT REPORT
+Date: 2026-12-14
+Scope: /Users/avanti/Documents/projects/GitHub/computer-science-lib
+
+1. EXECUTIVE SUMMARY
+
+Overall assessment: 5/10 as a learning repository, 3/10 as a maintainable
+software project.
+
+This is a useful personal knowledge library and an intentionally low-structure
+collection of computer science materials. It contains real value: many
+algorithms, JavaScript exercises, theory lists, books, and notes. The main
+problem is that content does not follow one organization system. Topics,
+exercises, plans, tasks, solutions, media, and external links are mixed.
+
+The repository is suitable for continued study, but not yet for easy searching,
+repeatable testing, or public publication. The highest-priority improvements
+are:
+
+1. Add a real README with a table of contents and navigation.
+2. Separate canonical materials, exercises, solutions, media, and archives.
+3. Normalize directory and file names.
+4. Convert major subject lists into one consistent catalog format.
+5. Add tests and a runner for JavaScript exercises.
+6. Move large binaries and third-party PDFs to a documented assets/archive area
+   or remove duplicates.
+7. Replace scattered URLs and screenshots with structured markdown notes.
+
+
+2. CURRENT DIRECTORY MAP
+
+computer-science-lib/
+|-- README.md
+|-- LIST.txt
+|-- PLAN.txt
+|-- TOOLS.txt
+|-- Data-analysis/
+|   `-- LIST.txt
+|-- JS/
+|   |-- PLAN.txt
+|   |-- objFns*.js
+|   |-- NODEJS/
+|   |-- RXJS/
+|   |-- angular/
+|   |-- interview/
+|   |-- jquery/
+|   `-- react/
+|-- ai-theory/
+|   `-- LIST.txt
+|-- algorithms/
+|   `-- LIST.txt
+|-- architecture/
+|   |-- LIST.txt
+|   `-- Pat...architecture PDF
+|-- asm/
+|   |-- file.c
+|   |-- file_asm.md
+|   |-- file_asm.s
+|   `-- notes
+|-- books/
+|   |-- PDFs
+|   `-- one DJVU
+|-- databases/
+|   |-- LIST.txt
+|   `-- PLAN.txt
+|-- devops/
+|   `-- LIST.txt
+|-- exercises/
+|   |-- PLAN.txt
+|   |-- DynamicProg/
+|   |   `-- 35 problem directories
+|   `-- around 50 standalone JavaScript problem directories
+|-- exercises-primitive/
+|   |-- index.js
+|   |-- javascript/
+|   `-- sql.jpeg
+|-- exercises-advanced/
+|   `-- LIST.txt
+|-- front-web/
+|   |-- LIST.txt
+|   `-- polif.html
+|-- function-prog/
+|   `-- fp/LIST.txt
+|-- git-theory/
+|   `-- PLAN.txt
+|-- hardware/
+|   `-- LIST.txt
+|-- network-linux/
+|   |-- LIST.txt
+|   `-- vim/LIST.txt
+|-- php-perl/
+|   `-- LIST.txt
+|-- security/
+|   |-- LIST.txt
+|   `-- DDoS reference image
+`-- windows/
+    `-- PLAN.txt
+
+
+3. ACTUAL INVENTORY
+
+Approximate current file counts:
+- JavaScript: 86
+- JavaScript exercise files: 80
+- Text/markdown: 94
+- PDFs: 9
+- One DJVU
+- Images: 2
+- HTML: 1
+- Assembly source: 1
+- C source: 1
+
+Repository size is about 96 MB.
+- Repository working tree: about 96 MB.
+- books/ is about 48 MB.
+- .git/ is about 46 MB.
+
+The exercise collection is the strongest implemented part:
+- exercises/DynamicProg/ has complete task/index pairs for many LeetCode-style
+  problems.
+- exercises/ contains standalone JavaScript problems for promises, arrays,
+  timers, debounce, throttling, and functional utilities.
+- exercises-primitive/ contains more basic JavaScript and SQL materials.
+
+The subject directories are mostly catalogs of links and short notes. They are
+not a complete learning system by themselves.
+
+
+4. OBSERVED STRENGTHS
+
+- Clear personal subject coverage across algorithms, databases, security,
+  JavaScript, DevOps, architecture, hardware, operating systems, and web.
+- The repository is language-inclusive: Ukrainian, Russian, and English content
+  can coexist and be useful.
+- Dynamic programming problems have a consistent task.txt plus index.js pattern.
+- Some standalone exercise directories have multiple implementation attempts,
+  which is useful while learning but should be consolidated before release.
+- The presence of PLAN.txt and LIST.txt provides a record of planned topics.
+- The git repository has no currently visible uncommitted changes.
+- Large books and PDFs show evidence of real study materials rather than
+  placeholders.
+
+
+5. MAIN STRUCTURAL PROBLEMS
+
+A. README is too small
+
+README.md contains only the project name and a Blogger link. It does not explain
+scope, navigation, conventions, prerequisites, or how to run exercises.
+
+B. Mixed content taxonomies
+
+The repository mixes:
+- topic indexes,
+- external course links,
+- personal plans,
+- task statements,
+- implementations,
+- archived PDFs,
+- screenshots,
+- drafts,
+- HTML experiments.
+
+The same resource may belong to several subject areas, but no metadata or
+cross-reference system exists.
+
+C. No canonical naming convention
+
+Examples include:
+- JS/ instead of javascript/
+- Data-analysis/ with a hyphen,
+- exercises-primitive/ and exercises-advanced/
+- spaces and capitalized names in books,
+- Mixed case in topic paths,
+- Ukrainian and Russian names in file-system paths,
+- index.js, index2.js, index3.js plus descriptive filenames.
+
+D. Duplicate exercise naming
+
+Multiple folders represent the same concept or have two/three solutions
+(index.js and index2.js). It is unclear which solution is canonical or final.
+Examples include:
+- DynamicProg/maximumSubarray/
+- DynamicProg/longestValidParentheses/
+- exercises-primitive/javascript/
+- counter/ and counter2/
+
+E. No automated validation
+
+There is no package.json, test runner, lint configuration, or exercise fixture
+system visible. JavaScript solutions cannot be run or tested consistently.
+
+F. Large binary assets
+
+books/ is the largest content area and many PDFs are likely copyrighted or
+third-party. Keeping commercial or educational PDFs directly in a public
+repository may create licensing and download-weight problems.
+
+G. Images are placed in subject folders
+
+The SQL interview screenshot and DDoS reference image are currently stored
+inside exercise/security folders. They need descriptive names and markdown
+context. A DDoS reference should be kept as a defensive or documentation
+example, not as an executable instruction.
+
+H. Topic lists are inconsistent
+
+Some subject folders contain only LIST.txt. Others have PLAN.txt. Some have
+nested folders. Many lists contain raw URLs without title, status, or language.
+
+I. Exercise metadata is weak
+
+Many task.txt files are self-contained, but there is no common metadata for:
+- source,
+- difficulty,
+- topic,
+- expected complexity,
+- test cases,
+- canonical solution,
+- status,
+- language,
+- last-reviewed date.
+
+J. Weak separation of source and archive
+
+No archive/ or drafts/ convention exists. There is no clear distinction
+between active study material and historical notes.
+
+
+6. RECOMMENDED STRUCTURE
+
+computer-science-lib/
+|-- README.md
+|-- CONTRIBUTING.md
+|-- package.json                 # optional Node exercise runner
+|-- docs/
+|   |-- getting-started.md
+|   |-- learning-path.md
+|   `-- conventions.md
+|-- topics/
+|   |-- algorithms/
+|   |   |-- README.md
+|   |   |-- sorting/
+|   |   |-- graphs/
+|   |   `-- dynamic-programming/
+|   |-- data-structures/
+|   |-- databases/
+|   |   |-- README.md
+|   |   |-- sql/
+|   |   |-- index-design/
+|   |   `-- interview/
+|   |-- javascript/
+|   |   |-- README.md
+|   |   |-- core/
+|   |   |-- async/
+|   |   |-- nodejs/
+|   |   |-- rxjs/
+|   |   `-- frameworks/
+|   |-- data-analysis/
+|   |-- ai/
+|   |-- architecture/
+|   |-- devops/
+|   |-- frontend/
+|   |-- functional-programming/
+|   |-- hardware/
+|   |-- networks/
+|   |-- security/
+|   |-- git/
+|   |-- php/
+|   |-- windows/
+|   `-- assembly/
+|-- exercises/
+|   |-- README.md
+|   |-- catalog.json
+|   |-- javascript/
+|   |   |-- primitives/
+|   |   |-- arrays/
+|   |   |-- promises/
+|   |   `-- dynamic-programming/
+|   |-- sql/
+|   |-- algorithms/
+|   `-- tests/
+|-- solutions/
+|   `-- javascript/
+|-- assets/
+|   |-- images/
+|   |-- diagrams/
+|   `-- slides/
+|-- resources/
+|   |-- books.catalog.json
+|   |-- courses.md
+|   `-- external-links.md
+|-- scripts/
+|   `-- validate-content.js
+`-- archive/
+    `-- old-notes-and-drafts/
+
+The recommended structure keeps learning topics and executable exercises
+separate. It may initially contain aliases or links until a full migration is
+completed.
+
+
+7. RECOMMENDED MIGRATION
+
+Phase 1 - Documentation and navigation
+
+- Replace README.md with:
+  - project purpose,
+  - learning map,
+  - repository structure,
+  - naming conventions,
+  - how to run examples,
+  - content status legend,
+  - external asset/license note.
+- Add docs/learning-path.md for beginner, intermediate, and interview tracks.
+- Add links from each topic folder to related exercises.
+
+Phase 2 - Normalize active topics
+
+Rename all main directories to lowercase kebab-case:
+- JS/ -> topics/javascript/
+- Data-analysis/ -> topics/data-analysis/
+- ai-theory/ -> topics/ai/
+- front-web/ -> topics/frontend/
+- function-prog/ -> topics/functional-programming/
+- network-linux/ -> topics/networks-linux/
+- php-perl/ -> topics/php-perl/
+- git-theory/ -> topics/git/
+
+Keep old directory names temporarily as README redirect stubs if external links
+depend on them.
+
+Phase 3 - Consolidate exercises
+
+For each problem directory use:
+
+exercises/javascript/<category>/<problem-slug>/
+|-- README.md
+|-- task.md
+|-- solution.js
+|-- solution.test.js
+`-- notes.md
+
+Do not keep index.js and index2.js unless each file represents a deliberately
+documented alternative, such as brute-force vs dynamic-programming.
+
+Minimum exercise metadata:
+- slug
+- title
+- source
+- difficulty
+- topic
+- language
+- status
+- time complexity
+- space complexity
+
+Phase 4 - Introduce validation
+
+Add one Node-based runner. Initial commands:
+- npm test
+- npm run lint
+- npm run validate
+
+The validator should check:
+- README presence,
+- broken relative markdown links,
+- missing task or solution files,
+- filename conventions,
+- duplicate slugs,
+- empty files,
+- invalid JSON catalogs.
+
+Phase 5 - Process media and binaries
+
+- Rename sql.jpeg to a descriptive asset name.
+- Create a markdown note for the SQL interview screenshot:
+  exercises/sql/interview/medium/questions.md
+- Store the DDoS-related image under assets/images/security/ with an explanatory
+  document for defensive testing and authorized environments only.
+- Keep copyright-safe PDFs in a catalog only, unless redistribution is allowed.
+- Consider Git LFS or external links for large binary resources.
+
+
+8. CONTENT-TO-LOCATION MAPPING
+
+Attached SQL interview screenshot:
+- Recommended location:
+  topics/databases/sql/interview/medium.md
+- Or:
+  exercises/sql/interview/medium/
+- Include questions as editable text, a schema example, sample solutions,
+  complexity notes, and a source/license field.
+- Do not leave the image alone in exercises-primitive/.
+
+Attached DDoS image:
+- Recommended location:
+  topics/security/ddos-defense/
+- Keep it as a defensive reference or environment-safety note.
+- Name it with a descriptive slug such as ddos-cbr-defense-reference.jpg.
+- Add context explaining authorization, lab usage, and safe alternatives.
+- Do not present it as instructions for an unauthorized attack.
+
+
+9. PRIORITY BACKLOG
+
+P0 - Safety and repository correctness
+
+1. Define that external PDFs are documented and redistributable.
+2. Remove or catalog unidentified licensed binaries.
+3. Add license information and a data/source policy.
+4. Replace destructive or misleading filenames if any.
+
+P1 - Navigation
+
+1. Rewrite README.md.
+2. Create docs/learning-path.md.
+3. Add topic README.md files.
+4. Convert raw LIST.txt collections into Markdown tables.
+
+P2 - Exercise quality
+
+1. Choose canonical solutions.
+2. Add tests for JavaScript implementations.
+3. Rename index.js and index2.js versions meaningfully.
+4. Add complexity and edge-case explanations.
+5. Add SQL schema fixtures and expected query results.
+
+P3 - Maintainability
+
+1. Add package.json and npm scripts.
+2. Add ESLint or a lightweight standard.
+3. Add relative-link validation.
+4. Add a metadata catalog for topics and exercises.
+
+P4 - Media and publishing
+
+1. Optimize images.
+2. Add alt text and source attribution.
+3. Decide whether books/ should remain in Git.
+4. Add a static learning site only after content structure is stable.
+
+
+10. FIRST SAFE MIGRATION STEPS
+
+Do not begin by moving every file in one commit. Use the following sequence:
+
+1. Add this report and rewrite README.md.
+2. Add a small exercises catalog without moving files.
+3. Rename 5-10 exercise directories to a uniform slug convention.
+4. Add tests for only those renamed exercises.
+5. Establish topics/<topic>/README.md for 3-5 priority subjects.
+6. Move SQL and DDoS screenshots to assets/docs with explanatory markdown.
+7. Decide the policy for books/ before adding or renaming PDFs.
+8. Run validation and fix links after each batch.
+
+
+11. QUALITY NOTES
+
+- No build system or package manifest is currently present.
+- No exercise test suite is visible.
+- No CI configuration is visible.
+- No license file is visible.
+- No canonical table of contents exists.
+- No content status model exists.
+- No common language convention exists for generated and linked URLs.
+- The repository is already usable as a personal archive but should not be
+  presented as an authoritative structured course until the catalog and tests
+  are added.
+
+
+12. FINAL RECOMMENDATION
+
+Treat the repository as an active "knowledge base," not as a collection of
+disconnected folders. The immediate goal should be discoverability:
+README -> learning path -> topic -> exercise -> solution -> tests.
+
+Use lowercase kebab-case for new folders, keep all new tasks in Markdown,
+separate resources from canonical notes, and test every executable JavaScript
+solution that is promoted to the main collection.
