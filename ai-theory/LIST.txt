@@ -1,5 +1,158 @@
-нейронні мережі (ру)
-https://www.youtube.com/playlist?list=PLlb7e2G7aSpTd91sd82VxWNdtTZ8QnFne
+# Штучний інтелект: карта галузей
 
-дата аналітика 
-https://youtube.com/playlist?list=PLgjkUR-q0yNK8rR-inhOnoyH1R4557gOT&si=XtgmvRXcrRt4kIRr
+## Коротка ієрархія
+
+1. **Штучний інтелект (AI)** — широка область створення систем, які сприймають дані,
+   навчаються, міркують, приймають рішення або виконують дії.
+2. **Machine Learning (ML)** — підгалузь AI, де система вивчає закономірності з даних
+   замість виконання повністю жорстко запрограмованих правил.
+3. **Deep Learning (DL)** — підгалузь ML, що використовує багатошарові нейронні мережі
+   для складних шаблонів у тексті, зображеннях, аудіо й інших даних.
+4. **Generative AI** — підгалузь DL/AI для створення тексту, зображень, аудіо, відео,
+   коду й синтетичних даних.
+5. **LLM** — великі мовні моделі, навчені передбачати й генерувати мову.
+   Модель не «знає відповіді» механічно: вона оцінює ймовірності та продукує текст.
+6. **AI agents / Agentic AI** — системи, які поєднують модель із ціллю, пам’яттю,
+   плануванням, інструментами та циклом перевірки виконання завдання.
+
+Загальна схема:
+
+`AI → Machine Learning → Deep Learning → Generative AI → LLM / мультимодальні моделі`
+
+`LLM + інструменти + пам’ять + перевірка → AI agents`
+
+## Чим займається кожна галузь
+
+| Галузь | Що вивчає або створює | Типові задачі | Типові дані |
+|---|---|---|---|
+| Штучний інтелект | Інтелектуальна поведінка машин | Класифікація, пошук, планування, рішення, генерація | Текст, таблиці, зображення, відео, сенсори |
+| Machine Learning | Навчання закономірностей із прикладів | Регресія, класифікація, кластеризація, ранжування | Табличні й символьні дані |
+| Deep Learning | Багатошарові нейронні представлення | Розпізнавання, генерація, переклад, автономне керування | Великі набори ознак і необроблених даних |
+| Neural Networks | Архітектури штучних нейронів | Навчання нелінійних зв’язків і представлення даних | Числові вектори та тензори |
+| NLP / Text AI | Розуміння й створення мови | Класифікація, сумаризація, пошук, переклад | Текст і документи |
+| LLM | Масштабні генеративні мовні моделі | Діалоги, генерація коду, аналіз тексту, reasoning-подібні відповіді | Великий текстовий і мультимодальний корпус |
+| Computer Vision | Зображення й відео | Об’єктне розпізнавання, сегментація, OCR, трекінг | Пікселі, відеокадри, 3D |
+| Speech AI | Мова й аудіо | ASR/STT, TTS, ідентифікація, шумоприглушення | Звукові хвилі й аудіофайли |
+| Reinforcement Learning | Навчання через нагороди й середовище | Ігри, робототехніка, оптимізація рішень | Стани, дії та нагороди |
+| Generative AI | Новий синтетичний контент | Текст, зображення, відео, музика, код, 3D, дані | Prompt-и й навчальні представлення |
+| RAG | Зв’язок моделі із перевіреними даними | Пошук документації, корпоративні асистенти, citations | Тексти, база знань, embeddings |
+| AI Agents | Автономне виконання багатокрокових цілей | Планування, виклики інструментів, перевірка, робота з файловою системою | Ціль, контекст, інструменти та пам’ять |
+| MLOps / LLMOps | Розгортання й експлуатація моделей | Моніторинг, версіонування, CI/CD, безпека, оцінка якості | Метрики, артефакти, логування й промпти |
+| AI Security | Захист і оцінка ризиків AI | Prompt injection, витік даних, red teaming, фільтрація | Класи атак і системні обмеження |
+| AI Hardware | Ефективне виконання моделей | Навчання й inference на GPU, TPU, NPU й specialized chips | Моделі, тензори, pipeline даних |
+| Robotics / Embodied AI | Зв’язок моделей із фізичними системами | Навігація, маніпуляція, візуальний control-loop | Камери, лідар, датчики й актуатори |
+
+## Нейромережі і розвиток
+
+- DeepLearning.AI — курси про нейромережі, deep learning і практичні AI-системи.
+  https://www.deeplearning.ai/
+
+- Neural Networks and Deep Learning — нейронні мережі від основ до практичної реалізації.
+  https://www.deeplearning.ai/short-courses/
+
+- PyTorch Tutorials — офіційні приклади нейромереж, навчання й inference.
+  https://docs.pytorch.org/tutorials/
+
+- TensorFlow Tutorials — офіційні моделі й приклади deep learning.
+  https://www.tensorflow.org/tutorials
+
+- Stanford CS231n — Computer Vision і CNN.
+  https://cs231n.stanford.edu/
+
+- Stanford CS224n — NLP із deep learning.
+  https://web.stanford.edu/class/cs224n/
+
+- Семінар нейронних мереж, російськомовний.
+  https://www.youtube.com/playlist?list=PLlb7e2G7aSpTd91sd82VxWNdtTZ8QnFne
+
+## Machine Learning
+
+- IBM: AI і Machine Learning — загальне пояснення зв’язку AI, ML і deep learning.
+  https://www.ibm.com/think/topics/artificial-intelligence
+
+- IBM: What is Machine Learning?
+  https://www.ibm.com/think/topics/machine-learning
+
+- Scikit-learn — офіційний handbook для classical ML.
+  https://scikit-learn.org/stable/
+
+- Kaggle Learn — практичні курси ML, Python, feature engineering і validation.
+  https://www.kaggle.com/learn
+
+- Google Machine Learning Crash Course.
+  https://developers.google.com/machine-learning/crash-course
+
+- Data Analytics playlist.
+  https://youtube.com/playlist?list=PLgjkUR-q0yNK8rR-inhOnoyH1R4557gOT
+
+## Large Language Models
+
+- Hugging Face Course — Transformers, LLM і practical NLP.
+  https://huggingface.co/learn
+
+- Hugging Face Transformers docs.
+  https://huggingface.co/docs/transformers
+
+- OpenAI API docs — LLM integration, models і structured outputs.
+  https://developers.openai.com/api/docs
+
+- Anthropic Claude docs — промпти, tool use і agentic patterns.
+  https://platform.claude.com/docs
+
+- Google Gemma — відкриті моделі і документація локального розгортання.
+  https://ai.google.dev/gemma
+
+- Meta Llama — моделі, license і документи для розробників.
+  https://llama.com/
+
+- Lil'Log / Understanding Transformers — практичні пояснення Transformer architecture.
+  https://lilianweng.github.io/posts/2023-05-24-transformer/
+
+- Building RAG systems — офіційна рекомендація OpenAI для retrieval-grounded застосунків.
+  https://platform.openai.com/docs/guides/rag
+
+## AI Agents
+
+- OpenAI Agents docs — agent runtime, tools, handoffs і managed orchestration.
+  https://developers.openai.com/api/docs/guides/agents
+
+- Anthropic: Building effective agents — workflows проти автономних агентів.
+  https://www.anthropic.com/research/building-effective-agents
+
+- LangGraph — багатокрокові графові агентні системи.
+  https://langchain-ai.github.io/langgraph/
+
+- Microsoft Agent Framework / Semantic Kernel — enterprise AI orchestrations.
+  https://learn.microsoft.com/en-us/semantic-kernel/
+
+- CrewAI docs — координація групи AI-агентів.
+  https://docs.crewai.com/
+
+- MCP — Model Context Protocol для підключення моделей до tool/context data.
+  https://modelcontextprotocol.io/
+
+## Комп’ютерний зір, аудіо, reinforcement і MLOps
+
+- OpenCV — комп’ютерний зір і image processing.
+  https://docs.opencv.org/
+
+- Hugging Face Audio Course.
+  https://huggingface.co/learn/audio-course
+
+- OpenAI Whisper — speech-to-text.
+  https://github.com/openai/whisper
+
+- Stable Baselines3 — reinforcement learning у Python.
+  https://stable-baselines3.readthedocs.io/
+
+- OpenAI Gymnasium — standard environments для RL.
+  https://gymnasium.farama.org/
+
+- MLflow — tracking, registry і production ML lifecycle.
+  https://mlflow.org/
+
+- Kubeflow — ML workflow-и для Kubernetes.
+  https://www.kubeflow.org/
+
+- ONNX Runtime — cross-platform inference для ML моделей.
+  https://onnxruntime.ai/

@@ -1,3 +1,134 @@
+---
+
+# Архітектура програмного забезпечення: актуальні джерела
+
+## Класичні основні книги
+
+Актуальні для фундаментальних понять і широко використовуються досі; конкретні приклади технологій
+рекомендується доповнювати сучасними документами виробників і практиками свого проєкту.
+
+- **Clean Architecture**, Robert C. Martin — межі модулів, незалежність фреймворків, шарована структура.
+  https://www.pearson.com/en-us/subject-catalog/p/clean-architecture/P200000009528
+
+- **Domain-Driven Design: Tackling Complexity in the Heart of Software**, Eric Evans — bounded context,
+  ubiquitous language, агрегати, доменні моделі та межі підсистем.
+  https://www.oreilly.com/library/view/domain-driven-design-tackling/0321125215/
+
+- **Patterns of Enterprise Application Architecture**, Martin Fowler — перевірені архітектурні й
+  корпоративні патерни, каталог доступний безкоштовно онлайн.
+  https://martinfowler.com/eaaCatalog/
+
+- **Designing Data-Intensive Applications**, Martin Kleppmann — розподілені системи, сховища даних,
+  консистентність, реплікація, потоки подій і надійність.
+  https://dataintensive.net/
+
+- **Fundamentals of Software Architecture**, Mark Richards та Neal Ford — роли архітектора, trade-off
+  analysis, модульність, розподілені архітектури та оновлені практики.
+  https://www.oreilly.com/library/view/fundamentals-of-software/9781493244508/
+
+- **Building Microservices, 2nd Edition**, Sam Newman — межі сервісів, розгортання, спостережуваність,
+  API, дані, організаційні наслідки.
+  https://www.oreilly.com/library/view/building-microservices-2nd/9781492034025/
+
+- **Software Architecture: The Hard Parts**, Neal Ford, Mark Richards, Pramod Sadalage та Zhamak Dehghani —
+  складні архітектурні рішення для розподілених систем і компроміси в межах різних контекстів.
+  https://www.oreilly.com/library/view/software-architecture-the/9781492086895/
+
+- **Refactoring**, Martin Fowler — технічна дисципліна безпечної зміни коду та покращення внутрішньої структури.
+  https://martinfowler.com/books/refactoring.html
+
+- **The Design of Web APIs**, Arnaud Lauret — практики проєктування, документування й еволюції REST/OpenAPI API.
+  https://www.manning.com/books/the-design-of-web-apis
+
+## Офіційні методики й довідники
+
+- C4 Model — офіційна методика візуалізації контексту, контейнерів, компонентів і коду.
+  https://c4model.com/
+
+- Simon Brown, Visualising Software Architecture — книга й приклади моделювання C4.
+  https://c4model.com/book
+
+- Microsoft Azure Architecture Center — reference architectures, cloud design patterns і рекомендації
+  для надійності, безпеки, масштабованості й оцінки варіантів.
+  https://learn.microsoft.com/en-us/azure/architecture/
+
+- Microsoft Cloud Adoption Framework — архітектура організаційних платформ, міграції та governance.
+  https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/
+
+- AWS Well-Architected Framework — Operational Excellence, Security, Reliability, Performance,
+  Cost Optimization і Sustainability.
+  https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html
+
+- Google Cloud Architecture Framework — практики проєктування хмарних систем і операційної моделі.
+  https://cloud.google.com/architecture/framework
+
+- The Twelve-Factor App — практичні правила масштабованих cloud-native вебзастосунків.
+  https://12factor.net/
+
+- OpenAPI Specification — стандарт опису REST API та інструменти документації.
+  https://spec.openapis.org/oas/latest.html
+
+- AsyncAPI Specification — стандарти опису event-driven і асинхронних API.
+  https://www.asyncapi.com/docs/reference/specification/v3.0.0
+
+- Cloud Native Computing Foundation — глосарій, reference projects і сучасні хмарні архітектури.
+  https://www.cncf.io/
+
+- OWASP Application Security — security architecture, threat modeling і перевірені controls.
+  https://owasp.org/www-project-application-security-verification-standard/
+
+- Software Engineering Institute, Architecture Tradeoff Analysis Method — формальний підхід до оцінки
+  архітектурних компромісів і ризиків.
+  https://resources.sei.cmu.edu/library/asset-view.cfm?assetid=513796
+
+## Каталоги патернів і приклади системного проєктування
+
+- Martin Fowler, Architectural Decision Records — практика документування рішень та їх контексту.
+  https://martinfowler.com/articles/architectural-significance.html
+
+- Architectural Decision Records — шаблони, інструменти й вивчення змін архітектурних рішень.
+  https://adr.github.io/
+
+- Martin Fowler, Microservices — визначення сучасного стилю розподіленої архітектури та її trade-offs.
+  https://martinfowler.com/articles/microservices.html
+
+- Team Topologies — архітектура команд, потоків роботи й меж відповідальності в технологічних організаціях.
+  https://teamtopologies.com/
+
+- Martin Fowler, Enterprise Application Architecture — каталог незалежних патернів для корпоративних систем.
+  https://martinfowler.com/eaaCatalog/
+
+- Refactoring Guru — патерни проєктування з схемами, прикладами й порівняннями.
+  https://refactoring.guru/design-patterns
+
+- Kubernetes Documentation — офіційні компоненти, workload patterns і operational architecture.
+  https://kubernetes.io/docs/concepts/architecture/
+
+- event-driven.io, Architecture Patterns — практичні статті з CQRS, Event Sourcing і модульними системами.
+  https://event-driven.io/
+
+## Корисні GitHub-проєкти
+
+- donnemartin/system-design-primer — гід до system design, масштабованості і типовим архітектурним задачам.
+  https://github.com/donnemartin/system-design-primer
+
+- iluwatar/java-design-patterns — приклади патернів у реальному Java-коді.
+  https://github.com/iluwatar/java-design-patterns
+
+- ddd-crew/ddd-starter-modelling-process — практичні шаблони Domain-Driven Design і workshop facilitation.
+  https://github.com/ddd-crew/ddd-starter-modelling-process
+
+- microsoft/api-guidelines — практичні рекомендації Microsoft із проєктування й еволюції REST API.
+  https://github.com/microsoft/api-guidelines
+
+- awesome-selfhosted/awesome-selfhosted — приклади розгортання автономних серверних сервісів.
+  https://github.com/awesome-selfhosted/awesome-selfhosted
+
+- kamranahmedse/design-patterns-for-humans — стислий огляд класичних патернів зі зрозумілими прикладами.
+  https://github.com/kamranahmedse/design-patterns-for-humans
+
+---
+
 мікросервіси українською (плейліст)
 https://www.youtube.com/playlist?list=PLQdGRloUd6QE1GkXsVUaNYUiHMOZzWRhZ
 

@@ -13,3 +13,164 @@ https://www.youtube.com/live/bd7ofOND6ZQ?t=680s
 
 interview questions 
 https://github.com/NotHarshhaa/DevOps-Interview-Questions
+
+---
+
+Найпопулярніші сертифікати DevOps
+================================
+
+Порядок нижче — від базових до професійних. Сертифікат найкраще вибирати за основним
+технологічним стеком підприємства: AWS/Azure/GCP, Kubernetes, Terraform або CI/CD.
+
+1. Docker / Containers
+
+Docker Certified Associate раніше був актуальним початковим підтвердженням навичок контейнерів,
+але офіційний Docker DCA зараз не публікується як поточний продукт. Для практичної перевірки краще
+розпочати з CNCF CKA/CKAD і портфеля контейнерного проєкту.
+
+- Docker документація та офіційні labs:
+  https://docs.docker.com/get-started/
+- Docker training:
+  https://www.docker.com/trainings/
+- Docker learning paths:
+  https://docs.docker.com/education/
+
+2. Linux Foundation / CNCF
+
+Certified Kubernetes Administrator (CKA)
+- Складність: середня; найцінніше для ролі Kubernetes/Platform Engineer.
+- Офіційний іспит:
+  https://training.linuxfoundation.org/certification/certified-kubernetes-administrator-cka/
+- Kubernetes Fundamentals LFS258:
+  https://training.linuxfoundation.org/training/kubernetes-fundamentals/
+- Офіційна документація Kubernetes:
+  https://kubernetes.io/docs/home/
+- Практика й симулятори:
+  https://killercoda.com/cka
+  https://killer.sh/cka
+
+Certified Kubernetes Application Developer (CKAD)
+- Складність: середня; для розробників, які упаковують і розгортання застосунків у Kubernetes.
+- Офіційна сторінка:
+  https://training.linuxfoundation.org/certification/certified-kubernetes-application-developer-ckad/
+- Офіційні підготовчі курси LF:
+  https://training.linuxfoundation.org/training/kubernetes-for-developers/
+
+Certified Kubernetes Security Specialist (CKS)
+- Складність: висока; потрібні CKA або рівнозначні практичні знання.
+- Офіційний іспит:
+  https://training.linuxfoundation.org/certification/certified-kubernetes-security-specialist/
+- Kubernetes Security Learning Path:
+  https://training.linuxfoundation.org/training/kubernetes-security-essentials-lfs260/
+- CIS Kubernetes Benchmark:
+  https://www.cisecurity.org/benchmark/kubernetes
+
+3. Infrastructure as Code
+
+HashiCorp Certified: Terraform Associate
+- Складність: початково-середня; один із найпрактичніших IaC-сертифікатів.
+- Офіційний курс і сертифікація:
+  https://developer.hashicorp.com/certifications/infrastructure-automation
+- Учбовий центр Terraform:
+  https://developer.hashicorp.com/terraform/tutorials
+- Практична документація:
+  https://developer.hashicorp.com/terraform/docs
+
+4. AWS
+
+AWS Certified Cloud Practitioner
+- Складність: початкова; корисний як перша хмарна сертифікація.
+- Офіційна сторінка:
+  https://aws.amazon.com/certification/certified-cloud-practitioner/
+- AWS Skill Builder exam prep:
+  https://skillbuilder.aws/category/exam-prep/cloud-practitioner
+
+AWS Certified Solutions Architect — Associate
+- Складність: середня; добре підходить для DevOps/SRE і cloud engineers.
+- Офіційна сторінка:
+  https://aws.amazon.com/certification/certified-solutions-architect-associate/
+- AWS Skill Builder:
+  https://skillbuilder.aws/category/exam-prep/solutions-architect-associate
+
+AWS Certified DevOps Engineer — Professional
+- Складність: висока; найбільш релевантний профільний AWS DevOps сертифікат.
+- Офіційна сторінка:
+  https://aws.amazon.com/certification/certified-devops-engineer-professional/
+- Exam Prep Plan:
+  https://skillbuilder.aws/category/exam-prep/devops-engineer-professional-DOP-C02
+- Офіційний exam guide:
+  https://docs.aws.amazon.com/aws-certification/latest/devops-engineer-professional-02/
+
+5. Microsoft Azure
+
+Microsoft Certified: Azure Administrator Associate
+- Складність: середня; основа для Azure DevOps/Platform Engineer.
+- Сертифікація і підготовка:
+  https://learn.microsoft.com/en-us/credentials/certifications/azure-administrator/
+- Microsoft Learn learning paths:
+  https://learn.microsoft.com/en-us/training/azure/
+
+Microsoft Certified: DevOps Engineer Expert
+- Складність: висока; спирається на Azure administrator/developer prerequisites.
+- Сертифікація AZ-400:
+  https://learn.microsoft.com/en-us/credentials/certifications/devops-engineer/
+- GitHub and Azure DevOps learning:
+  https://learn.microsoft.com/en-us/training/paths/evolve-your-devops-practices/
+
+6. Google Cloud
+
+Google Cloud Professional DevOps Engineer
+- Складність: висока; акцент на SRE, CI/CD, спостережуваності та інцидентах.
+- Офіційна сторінка:
+  https://cloud.google.com/learn/certification/cloud-devops-engineer
+- Офіційна документація підготовки:
+  https://cloud.google.com/training
+- Google Cloud Skills Boost:
+  https://www.cloudskillsboost.google/
+
+Google Cloud Professional Cloud Architect
+- Складність: середня-висока; корисний для облачно-архітектурної роботи.
+- Офіційна сторінка:
+  https://cloud.google.com/learn/certification/cloud-architect
+
+7. CI/CD і системи збиранки
+
+GitHub Foundations / GitHub Actions
+- GitHub Skills:
+  https://skills.github.com/
+- GitHub Actions документація:
+  https://docs.github.com/en/actions
+
+GitLab CI/CD
+- Офіційна документація CI/CD:
+  https://docs.gitlab.com/ee/ci/
+- GitLab learn:
+  https://university.gitlab.com/
+
+Jenkins
+- Jenkins офіційний handbook:
+  https://www.jenkins.io/doc/book/
+- Jenkins tutorials:
+  https://www.jenkins.io/doc/tutorials/
+
+Рекомендований маршрут
+=====================
+
+Для початківця:
+1. Linux і системне адміністрування.
+2. Docker і Docker Compose.
+3. GitHub Actions або GitLab CI.
+4. Terraform Associate.
+5. CKA.
+
+Для хмарного профілю:
+- AWS: Cloud Practitioner -> Solutions Architect Associate -> DevOps Engineer Professional.
+- Azure: AZ-104 -> AZ-400.
+- GCP: Associate Cloud Engineer -> Professional Cloud DevOps Engineer.
+
+Для security/SRE профілю:
+- CKA -> CKS.
+- Додати хмарну security-спеціалізацію за своїм провайдером:
+  https://cloud.google.com/learn/certification/cloud-security-engineer
+  https://learn.microsoft.com/en-us/credentials/certifications/security-engineer/
+  https://aws.amazon.com/certification/certified-security-specialty/
